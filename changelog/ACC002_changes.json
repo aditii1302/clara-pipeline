@@ -1,0 +1,157 @@
+{
+  "account_id": "ACC002",
+  "company_name": "Voltex Electrical Services",
+  "v1_created_from": "demo_call",
+  "v2_created_from": "onboarding_call",
+  "generated_at": "2026-03-06T04:49:46.435476Z",
+  "total_changes": 19,
+  "summary": "19 field(s) updated or confirmed during onboarding",
+  "changes": [
+    {
+      "field": "business_hours.end",
+      "old": "18:00",
+      "new": "17:30",
+      "reason": "Value confirmed/updated in onboarding"
+    },
+    {
+      "field": "business_hours.timezone",
+      "old": null,
+      "new": "America/Phoenix",
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "business_hours.confirmed",
+      "old": false,
+      "new": true,
+      "reason": "Value confirmed/updated in onboarding"
+    },
+    {
+      "field": "non_emergency_routing_rules",
+      "old": null,
+      "new": {
+        "action": "collect_and_callback",
+        "info_to_collect": [
+          "name",
+          "phone number",
+          "company name",
+          "issue description",
+          "best time to call back"
+        ],
+        "callback_promise": "next business day"
+      },
+      "reason": "New field added in onboarding"
+    },
+    {
+      "field": "special_rules",
+      "old": [],
+      "new": [
+        "If caller identifies as a property manager with multiple properties, flag as priority lead and note for sales team follow-up"
+      ],
+      "reason": "List updated in onboarding"
+    },
+    {
+      "field": "emergency_definition",
+      "old": [
+        "Power outage at commercial facility",
+        "Electrical fire or burning smell",
+        "Exposed live wiring",
+        "Life safety system failure due to electrical issue"
+      ],
+      "new": [
+        "Power outage at commercial facility affecting operations",
+        "Active electrical fire or burning smell from electrical panel",
+        "Exposed live wiring",
+        "Elevator or life safety system failure due to electrical issue"
+      ],
+      "reason": "List updated in onboarding"
+    },
+    {
+      "field": "emergency_routing_rules.after_timeout_action",
+      "old": null,
+      "new": "Tell caller we are paging our technician and they will call back within 30 minutes",
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "emergency_routing_rules.timeout_seconds",
+      "old": null,
+      "new": 60,
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "emergency_routing_rules.secondary_contact",
+      "old": null,
+      "new": "Backup on-call electrician",
+      "reason": "New field added in onboarding"
+    },
+    {
+      "field": "emergency_routing_rules.primary_phone",
+      "old": null,
+      "new": "602-555-0211",
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "emergency_routing_rules.secondary_phone",
+      "old": null,
+      "new": "602-555-0212",
+      "reason": "New field added in onboarding"
+    },
+    {
+      "field": "emergency_routing_rules.primary_contact",
+      "old": "On-call electrician rotation",
+      "new": "On-call electrician (rotating weekly)",
+      "reason": "Value confirmed/updated in onboarding"
+    },
+    {
+      "field": "software_systems",
+      "old": [
+        "ServiceTrade",
+        "CRM (unnamed)"
+      ],
+      "new": [
+        "ServiceTrade"
+      ],
+      "reason": "List updated in onboarding"
+    },
+    {
+      "field": "call_transfer_rules.transfer_fail_action",
+      "old": null,
+      "new": "Confirm info captured, promise callback",
+      "reason": "New field added in onboarding"
+    },
+    {
+      "field": "call_transfer_rules.timeout_seconds",
+      "old": null,
+      "new": 40,
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "call_transfer_rules.business_hours_primary",
+      "old": "Office admin",
+      "new": "Main Office",
+      "reason": "Value confirmed/updated in onboarding"
+    },
+    {
+      "field": "call_transfer_rules.business_hours_primary_phone",
+      "old": null,
+      "new": "602-555-0200",
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "call_transfer_rules.business_hours_fallback",
+      "old": null,
+      "new": "Maria (Office Admin)",
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "call_transfer_rules.business_hours_fallback_phone",
+      "old": null,
+      "new": "602-555-0201",
+      "reason": "Type changed during onboarding update"
+    }
+  ],
+  "fields_still_unknown": [
+    "Timezone not confirmed",
+    "Business hours unconfirmed (Saturday may apply)",
+    "Emergency on-call rotation phone numbers not provided"
+  ]
+}

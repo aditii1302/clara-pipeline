@@ -1,0 +1,30 @@
+ONBOARDING CALL TRANSCRIPT - Account ACC004 (ArcticAir HVAC)
+Date: 2024-01-25
+
+Onboarding Specialist: Let's finalize ArcticAir's configuration.
+
+Client: Sure. Hours are 7am to 5pm Monday through Friday. Central Time, Minneapolis.
+
+Onboarding Specialist: Emergency triggers?
+
+Client: No heat when outdoor temp is below 32F, no cooling in a food storage or server room, any gas smell near HVAC equipment, refrigeration failure in a restaurant or medical facility, complete system failure in a hospital or care facility.
+
+Onboarding Specialist: Emergency routing after hours?
+
+Client: On-call tech line 612-555-0400. 50 second timeout. If no answer, call backup tech at 612-555-0401. If that fails, text dispatch at 612-555-0402 and tell caller we'll have someone contact them within 20 minutes.
+
+Onboarding Specialist: Business hours?
+
+Client: Main line 612-555-0410. 35 second timeout. Then dispatcher at 612-555-0411.
+
+Onboarding Specialist: ServiceTrade?
+
+Client: Yes. Create work orders for all non-emergency requests. For emergencies, do NOT create a work order - our dispatcher handles that manually so we don't get duplicates.
+
+Onboarding Specialist: After hours non-emergency?
+
+Client: Collect name, number, company, equipment type, and issue description. We need equipment type because it helps our dispatcher assign the right tech.
+
+Onboarding Specialist: Any other rules?
+
+Client: If caller says the word "carbon monoxide" or "CO leak", treat it as a life safety emergency - immediately tell them to evacuate the building and call 911, then also connect them to our emergency line. This is top priority above everything else.

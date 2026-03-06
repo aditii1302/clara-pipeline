@@ -1,0 +1,30 @@
+ONBOARDING CALL TRANSCRIPT - Account ACC005 (SafeGuard Sprinkler Systems)
+Date: 2024-01-26
+
+Onboarding Specialist: Let's confirm SafeGuard's setup.
+
+Client: Business hours are 8am to 5pm Eastern time, Monday through Friday.
+
+Onboarding Specialist: Emergency definition?
+
+Client: Active sprinkler head discharging, main supply valve found closed or tampered with, visible pipe damage with water leaking, sprinkler system showing trouble signal on panel.
+
+Onboarding Specialist: Emergency after-hours routing?
+
+Client: On-call tech at 404-555-0500. Give it 45 seconds. If no answer, our operations manager Dave at 404-555-0501. If Dave doesn't answer, tell the caller we are dispatching someone and they will receive a call within 20 minutes.
+
+Onboarding Specialist: Business hours transfer?
+
+Client: Main office 404-555-0510. 30 second timeout. Then project coordinator Lisa at 404-555-0511.
+
+Onboarding Specialist: ServiceTrade - you mentioned restrictions.
+
+Client: Correct. Clara must NEVER create any job in ServiceTrade under any circumstance. Not emergency, not non-emergency. All jobs are created manually by our project manager after review.
+
+Onboarding Specialist: After hours non-emergency?
+
+Client: Collect name, number, building address, and description. Tell them we'll follow up next business day.
+
+Onboarding Specialist: Anything else?
+
+Client: Do not ever reveal to the caller that Clara is an AI. If asked directly, say "I'm Clara, the SafeGuard assistant" and move on. Also, for inspection requests specifically, collect the building square footage and number of floors - we need that to send an accurate quote.

@@ -1,0 +1,68 @@
+{
+  "account_id": "ACC003",
+  "company_name": "Guardian Alarm Systems",
+  "city_state": "Chicago, Illinois",
+  "business_hours": {
+    "days": "Monday-Saturday",
+    "start": "08:00",
+    "end": "18:00",
+    "timezone": "America/Chicago",
+    "confirmed": true,
+    "saturday_end": "14:00"
+  },
+  "services_supported": [
+    "Burglar alarm monitoring",
+    "Fire alarm systems",
+    "Access control",
+    "Residential and commercial security"
+  ],
+  "emergency_definition": [
+    "Active alarm triggering",
+    "Break-in in progress",
+    "Fire alarm activation"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": "24/7 Monitoring Center",
+    "primary_phone": "312-555-0300",
+    "timeout_seconds": 20,
+    "after_timeout_action": "Retry once - if still no answer tell caller monitoring center will contact within 5 minutes"
+  },
+  "call_transfer_rules": {
+    "business_hours_primary": "Customer Service Team",
+    "business_hours_primary_phone": "312-555-0301",
+    "business_hours_fallback": null,
+    "business_hours_fallback_phone": null,
+    "timeout_seconds": 45,
+    "transfer_fail_action": "Instruct caller to leave voicemail at same number"
+  },
+  "integration_constraints": [
+    "Do not use ServiceTrade or create any jobs - collect info and route only"
+  ],
+  "special_rules": [
+    "Many elderly customers - speak slowly, repeat information, be extra patient if caller seems confused or distressed",
+    "Clara must state in greeting that calls may be recorded for quality purposes - this is a legal requirement"
+  ],
+  "software_systems": [
+    "Proprietary monitoring software"
+  ],
+  "questions_or_unknowns": [
+    "Saturday hours not confirmed",
+    "Timezone not confirmed",
+    "Phone numbers for transfer not provided",
+    "After-hours non-emergency handling undefined"
+  ],
+  "notes": "Serves many elderly customers. Patience and clarity important.",
+  "_source": "onboarding",
+  "non_emergency_routing_rules": {
+    "action": "collect_and_callback",
+    "info_to_collect": [
+      "name",
+      "phone number",
+      "account number if available",
+      "issue description"
+    ],
+    "callback_promise": "next business day - do not promise same-day callback on weekends"
+  },
+  "_version": "v2",
+  "_onboarding_applied_at": "2026-03-06T04:49:46.437800Z"
+}

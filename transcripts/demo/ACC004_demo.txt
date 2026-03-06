@@ -1,0 +1,34 @@
+DEMO CALL TRANSCRIPT - Account ACC004
+Date: 2024-01-18
+
+Rep: Thanks for joining. Tell me about your company.
+
+Client: ArcticAir HVAC - commercial HVAC and refrigeration out of Minneapolis, Minnesota. We do installation, preventive maintenance, and emergency repairs.
+
+Rep: Current pain points?
+
+Client: Winter is brutal here. We get flooded with emergency calls when heating goes out. Our answering service is terrible - they don't understand HVAC and they give customers wrong information.
+
+Rep: What's an emergency?
+
+Client: No heat in winter, no cooling for a food storage facility or server room, gas leak related to HVAC, refrigeration unit failure affecting food safety. Those are all drop-everything situations.
+
+Rep: Non-emergency?
+
+Client: Routine PM scheduling, filter changes, efficiency complaints, new system quotes.
+
+Rep: What software?
+
+Client: We use ServiceTrade for work orders. Field guys all use it.
+
+Rep: Business hours?
+
+Client: 7am to 5pm Monday through Friday. Central Time. We have a 24/7 emergency line though.
+
+Rep: Routing?
+
+Client: During hours, front desk then dispatcher. After hours emergency line to on-call technician. We rotate the on-call weekly.
+
+Rep: Anything else?
+
+Client: Make sure the agent knows HVAC terminology. Customers say things like "my RTU is down" and the agent shouldn't be confused.

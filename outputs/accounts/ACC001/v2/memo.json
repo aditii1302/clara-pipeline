@@ -1,0 +1,73 @@
+{
+  "account_id": "ACC001",
+  "company_name": "Pinnacle Fire Protection",
+  "business_hours": {
+    "days": "Monday through Friday",
+    "start": "08:00",
+    "end": "17:00",
+    "timezone": "America/Chicago",
+    "confirmed": true
+  },
+  "office_address": null,
+  "city_state": "Dallas, Texas",
+  "services_supported": [
+    "fire protection"
+  ],
+  "emergency_definition": [
+    "Active sprinkler discharge",
+    "fire alarm activation",
+    "smoke detector going off",
+    "visible fire or water damage from a sprinkler"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": "on-call rotation",
+    "primary_phone": "214-555-0101",
+    "fallback_contact": null,
+    "fallback_phone": null,
+    "timeout_seconds": 45,
+    "after_timeout_action": "send a text to dispatch and leave the caller with assurance we'll call back within 15 minutes",
+    "secondary_contact": "Mike",
+    "secondary_phone": "214-555-0198"
+  },
+  "non_emergency_routing_rules": {
+    "action": "collect information",
+    "contact": null,
+    "phone": null,
+    "info_to_collect": [
+      "name",
+      "number",
+      "company name",
+      "brief description of issue"
+    ],
+    "callback_promise": "call back first thing next business day"
+  },
+  "call_transfer_rules": {
+    "business_hours_primary": "main office",
+    "business_hours_primary_phone": "214-555-0100",
+    "business_hours_fallback": "Sarah the dispatcher",
+    "business_hours_fallback_phone": "214-555-0145",
+    "timeout_seconds": 30,
+    "transfer_fail_action": null
+  },
+  "integration_constraints": [
+    "do not create a job for sprinkler emergencies"
+  ],
+  "special_rules": [
+    "if a caller mentions the word 'lawsuit' or 'attorney', transfer immediately to Janet at 214-555-0199"
+  ],
+  "after_hours_flow_summary": "collect information and promise callback next business day",
+  "office_hours_flow_summary": "transfer to main office or dispatcher",
+  "software_systems": [
+    "ServiceTrade"
+  ],
+  "questions_or_unknowns": [
+    "confirm business hours end time",
+    "confirm timezone",
+    "confirm primary and fallback phone numbers"
+  ],
+  "notes": "special handling for 'lawsuit' or 'attorney' mentions",
+  "_source": "onboarding",
+  "_extraction_model": "llama3-70b-8192",
+  "_version": "v2",
+  "_onboarding_applied_at": "2026-03-06T05:57:16.401780Z"
+}

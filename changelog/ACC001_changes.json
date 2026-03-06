@@ -1,0 +1,194 @@
+{
+  "account_id": "ACC001",
+  "company_name": "Pinnacle Fire Protection",
+  "v1_created_from": "demo_call",
+  "v2_created_from": "onboarding_call",
+  "generated_at": "2026-03-06T05:57:16.401780Z",
+  "total_changes": 25,
+  "summary": "25 field(s) updated or confirmed during onboarding",
+  "changes": [
+    {
+      "field": "non_emergency_routing_rules.info_to_collect",
+      "old": null,
+      "new": [
+        "name",
+        "number",
+        "company name",
+        "brief description of issue"
+      ],
+      "reason": "New field added in onboarding"
+    },
+    {
+      "field": "non_emergency_routing_rules.action",
+      "old": "collect_and_callback",
+      "new": "collect information",
+      "reason": "Value confirmed/updated in onboarding"
+    },
+    {
+      "field": "non_emergency_routing_rules.callback_promise",
+      "old": null,
+      "new": "call back first thing next business day",
+      "reason": "New field added in onboarding"
+    },
+    {
+      "field": "services_supported",
+      "old": [
+        "fire sprinkler installation",
+        "fire sprinkler maintenance",
+        "fire alarm systems",
+        "fire extinguisher servicing"
+      ],
+      "new": [
+        "fire protection"
+      ],
+      "reason": "List updated in onboarding"
+    },
+    {
+      "field": "notes",
+      "old": "customer is concerned about calls sounding robotic, especially in emergencies",
+      "new": "special handling for 'lawsuit' or 'attorney' mentions",
+      "reason": "Value confirmed/updated in onboarding"
+    },
+    {
+      "field": "call_transfer_rules.business_hours_primary",
+      "old": "main office number",
+      "new": "main office",
+      "reason": "Value confirmed/updated in onboarding"
+    },
+    {
+      "field": "call_transfer_rules.business_hours_fallback_phone",
+      "old": null,
+      "new": "214-555-0145",
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "call_transfer_rules.business_hours_primary_phone",
+      "old": null,
+      "new": "214-555-0100",
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "call_transfer_rules.timeout_seconds",
+      "old": null,
+      "new": 30,
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "call_transfer_rules.business_hours_fallback",
+      "old": "dispatcher Sarah",
+      "new": "Sarah the dispatcher",
+      "reason": "Value confirmed/updated in onboarding"
+    },
+    {
+      "field": "emergency_routing_rules.after_timeout_action",
+      "old": null,
+      "new": "send a text to dispatch and leave the caller with assurance we'll call back within 15 minutes",
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "emergency_routing_rules.secondary_phone",
+      "old": null,
+      "new": "214-555-0198",
+      "reason": "New field added in onboarding"
+    },
+    {
+      "field": "emergency_routing_rules.primary_phone",
+      "old": null,
+      "new": "214-555-0101",
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "emergency_routing_rules.timeout_seconds",
+      "old": null,
+      "new": 45,
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "emergency_routing_rules.secondary_contact",
+      "old": null,
+      "new": "Mike",
+      "reason": "New field added in onboarding"
+    },
+    {
+      "field": "business_hours.end",
+      "old": "5:00/5:30",
+      "new": "17:00",
+      "reason": "Value confirmed/updated in onboarding"
+    },
+    {
+      "field": "business_hours.timezone",
+      "old": null,
+      "new": "America/Chicago",
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "business_hours.start",
+      "old": "8:00",
+      "new": "08:00",
+      "reason": "Value confirmed/updated in onboarding"
+    },
+    {
+      "field": "business_hours.days",
+      "old": "Monday-Friday",
+      "new": "Monday through Friday",
+      "reason": "Value confirmed/updated in onboarding"
+    },
+    {
+      "field": "business_hours.confirmed",
+      "old": false,
+      "new": true,
+      "reason": "Value confirmed/updated in onboarding"
+    },
+    {
+      "field": "office_hours_flow_summary",
+      "old": "calls go to main office number, then dispatcher Sarah if no answer",
+      "new": "transfer to main office or dispatcher",
+      "reason": "Value confirmed/updated in onboarding"
+    },
+    {
+      "field": "emergency_definition",
+      "old": [
+        "Active sprinkler discharge",
+        "fire alarm going off",
+        "active fire",
+        "water damage"
+      ],
+      "new": [
+        "Active sprinkler discharge",
+        "fire alarm activation",
+        "smoke detector going off",
+        "visible fire or water damage from a sprinkler"
+      ],
+      "reason": "List updated in onboarding"
+    },
+    {
+      "field": "integration_constraints",
+      "old": [],
+      "new": [
+        "do not create a job for sprinkler emergencies"
+      ],
+      "reason": "List updated in onboarding"
+    },
+    {
+      "field": "special_rules",
+      "old": [
+        "make sure it doesn't sound robotic"
+      ],
+      "new": [
+        "if a caller mentions the word 'lawsuit' or 'attorney', transfer immediately to Janet at 214-555-0199"
+      ],
+      "reason": "List updated in onboarding"
+    },
+    {
+      "field": "after_hours_flow_summary",
+      "old": "calls go to on-call rotation",
+      "new": "collect information and promise callback next business day",
+      "reason": "Value confirmed/updated in onboarding"
+    }
+  ],
+  "fields_still_unknown": [
+    "confirm business hours end time",
+    "confirm timezone",
+    "confirm primary and fallback phone numbers"
+  ]
+}

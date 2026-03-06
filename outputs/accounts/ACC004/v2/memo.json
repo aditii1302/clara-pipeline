@@ -1,0 +1,70 @@
+{
+  "account_id": "ACC004",
+  "company_name": "ArcticAir HVAC",
+  "city_state": "Minneapolis, Minnesota",
+  "business_hours": {
+    "days": "Monday-Friday",
+    "start": "07:00",
+    "end": "17:00",
+    "timezone": "America/Chicago",
+    "confirmed": true
+  },
+  "services_supported": [
+    "Commercial HVAC installation",
+    "Preventive maintenance",
+    "Emergency HVAC repairs",
+    "Refrigeration"
+  ],
+  "emergency_definition": [
+    "No heat when outdoor temperature is below 32F",
+    "No cooling in food storage or server room",
+    "Gas smell near HVAC equipment",
+    "Refrigeration failure in restaurant or medical facility",
+    "Complete system failure in hospital or care facility"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": "On-call Tech",
+    "primary_phone": "612-555-0400",
+    "timeout_seconds": 50,
+    "after_timeout_action": "Text dispatch at 612-555-0402 and tell caller someone will contact within 20 minutes",
+    "secondary_contact": "Backup Tech",
+    "secondary_phone": "612-555-0401"
+  },
+  "call_transfer_rules": {
+    "business_hours_primary": "Main Line",
+    "business_hours_primary_phone": "612-555-0410",
+    "business_hours_fallback": "Dispatcher",
+    "business_hours_fallback_phone": "612-555-0411",
+    "timeout_seconds": 35
+  },
+  "integration_constraints": [
+    "Create ServiceTrade work orders for non-emergency requests only",
+    "Do NOT create work orders for emergencies - dispatcher handles manually to avoid duplicates"
+  ],
+  "special_rules": [
+    "If caller says carbon monoxide or CO leak - immediately tell them to evacuate and call 911, then also connect them to emergency line - this is life safety top priority"
+  ],
+  "software_systems": [
+    "ServiceTrade"
+  ],
+  "questions_or_unknowns": [
+    "Timezone not confirmed",
+    "Phone numbers not provided",
+    "On-call rotation assignment process unclear"
+  ],
+  "notes": "Clients use technical HVAC terms. Agent must handle terminology naturally.",
+  "_source": "onboarding",
+  "non_emergency_routing_rules": {
+    "action": "collect_and_callback",
+    "info_to_collect": [
+      "name",
+      "phone number",
+      "company name",
+      "equipment type",
+      "issue description"
+    ],
+    "callback_promise": "next business day"
+  },
+  "_version": "v2",
+  "_onboarding_applied_at": "2026-03-06T04:49:46.440003Z"
+}

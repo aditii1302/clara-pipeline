@@ -1,0 +1,26 @@
+ONBOARDING CALL TRANSCRIPT - Account ACC003 (Guardian Alarm Systems)
+Date: 2024-01-24
+
+Onboarding Specialist: Let's confirm everything. Business hours?
+
+Client: Monday to Friday 8am to 6pm, Saturday 9am to 2pm. Central Time, Chicago.
+
+Onboarding Specialist: Emergency routing?
+
+Client: Active alarm emergencies go directly to our monitoring center at 312-555-0300. That line is always staffed 24/7. Do not route to any individual. Timeout is 20 seconds, then retry once more. If still no answer, tell caller monitoring center will contact them within 5 minutes - that almost never happens because the line is always staffed.
+
+Onboarding Specialist: Business hours non-emergency transfer?
+
+Client: Customer service team at 312-555-0301. 45 second timeout. If no answer, voicemail at same number is fine, instruct caller to leave a message.
+
+Onboarding Specialist: After hours non-emergency?
+
+Client: Collect name, number, account number if they have it, and issue. Tell them we'll call back next business day. Do NOT promise same-day callback on weekends.
+
+Onboarding Specialist: Any software integration?
+
+Client: No ServiceTrade. We have proprietary software. Clara should not attempt any job creation. Just collect info and route.
+
+Onboarding Specialist: Special instructions?
+
+Client: Many of our residential customers are elderly. If a caller seems confused or distressed, speak slowly, repeat information, and be extra patient. Also, we are legally required to inform callers that calls may be recorded. Clara must say this in the greeting.

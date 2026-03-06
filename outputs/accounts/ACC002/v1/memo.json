@@ -1,0 +1,50 @@
+{
+  "account_id": "ACC002",
+  "company_name": "Voltex Electrical Services",
+  "city_state": "Phoenix, Arizona",
+  "business_hours": {
+    "days": "Monday-Friday",
+    "start": "07:00",
+    "end": "18:00",
+    "timezone": null,
+    "confirmed": false
+  },
+  "services_supported": [
+    "Commercial electrical contracting",
+    "Industrial electrical",
+    "Panel upgrades",
+    "Emergency electrical repairs"
+  ],
+  "emergency_definition": [
+    "Power outage at commercial facility",
+    "Electrical fire or burning smell",
+    "Exposed live wiring",
+    "Life safety system failure due to electrical issue"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": "On-call electrician rotation",
+    "primary_phone": null,
+    "timeout_seconds": null,
+    "after_timeout_action": null
+  },
+  "call_transfer_rules": {
+    "business_hours_primary": "Office admin",
+    "business_hours_primary_phone": null,
+    "business_hours_fallback": null,
+    "business_hours_fallback_phone": null,
+    "timeout_seconds": null
+  },
+  "integration_constraints": [],
+  "special_rules": [],
+  "software_systems": [
+    "ServiceTrade",
+    "CRM (unnamed)"
+  ],
+  "questions_or_unknowns": [
+    "Timezone not confirmed",
+    "Business hours unconfirmed (Saturday may apply)",
+    "Emergency on-call rotation phone numbers not provided"
+  ],
+  "notes": "Client wants professional and quick service. Commercial clients do not want to be on hold.",
+  "_source": "demo"
+}

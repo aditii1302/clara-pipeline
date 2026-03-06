@@ -1,0 +1,30 @@
+ONBOARDING CALL TRANSCRIPT - Account ACC002 (Voltex Electrical Services)
+Date: 2024-01-23
+
+Onboarding Specialist: Let's lock in your configuration. Business hours?
+
+Client: Monday through Friday, 7am to 5:30pm. Mountain Time. We decided Saturday is not official so don't include it.
+
+Onboarding Specialist: Emergency definition precise?
+
+Client: Power outage at a commercial facility affecting operations, active electrical fire or burning smell from electrical panel, exposed live wiring, elevator or life safety system failure due to electrical issue.
+
+Onboarding Specialist: After hours emergency routing?
+
+Client: We have three on-call electricians on rotation. The current on-call number will be set in Clara each week. For now use 602-555-0211 as the default. Timeout is 60 seconds. If no answer, try 602-555-0212. If still no answer after another 60 seconds, tell caller we're paging our technician and they'll call back within 30 minutes.
+
+Onboarding Specialist: Business hours transfer?
+
+Client: 602-555-0200. 40 second timeout. If no answer, to our office admin Maria at 602-555-0201.
+
+Onboarding Specialist: ServiceTrade?
+
+Client: Yes we use it. Clara can create jobs for both emergency and non-emergency service requests. No restrictions.
+
+Onboarding Specialist: Non-emergency after hours?
+
+Client: Collect name, number, company, issue description, and best time to call back. Tell them next business day.
+
+Onboarding Specialist: Anything special?
+
+Client: If caller mentions they are a property manager with more than one property, flag it as a priority lead and make a note. We want our sales team to follow up separately.

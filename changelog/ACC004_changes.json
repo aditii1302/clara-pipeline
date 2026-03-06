@@ -1,0 +1,141 @@
+{
+  "account_id": "ACC004",
+  "company_name": "ArcticAir HVAC",
+  "v1_created_from": "demo_call",
+  "v2_created_from": "onboarding_call",
+  "generated_at": "2026-03-06T04:49:46.440055Z",
+  "total_changes": 16,
+  "summary": "16 field(s) updated or confirmed during onboarding",
+  "changes": [
+    {
+      "field": "business_hours.timezone",
+      "old": null,
+      "new": "America/Chicago",
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "business_hours.confirmed",
+      "old": false,
+      "new": true,
+      "reason": "Value confirmed/updated in onboarding"
+    },
+    {
+      "field": "non_emergency_routing_rules",
+      "old": null,
+      "new": {
+        "action": "collect_and_callback",
+        "info_to_collect": [
+          "name",
+          "phone number",
+          "company name",
+          "equipment type",
+          "issue description"
+        ],
+        "callback_promise": "next business day"
+      },
+      "reason": "New field added in onboarding"
+    },
+    {
+      "field": "special_rules",
+      "old": [
+        "Agent should be familiar with HVAC terminology (RTU, AHU, etc)"
+      ],
+      "new": [
+        "If caller says carbon monoxide or CO leak - immediately tell them to evacuate and call 911, then also connect them to emergency line - this is life safety top priority"
+      ],
+      "reason": "List updated in onboarding"
+    },
+    {
+      "field": "emergency_definition",
+      "old": [
+        "No heat in winter",
+        "No cooling for food storage or server room",
+        "Gas leak related to HVAC",
+        "Refrigeration failure affecting food safety",
+        "Complete system failure in hospital or care facility"
+      ],
+      "new": [
+        "No heat when outdoor temperature is below 32F",
+        "No cooling in food storage or server room",
+        "Gas smell near HVAC equipment",
+        "Refrigeration failure in restaurant or medical facility",
+        "Complete system failure in hospital or care facility"
+      ],
+      "reason": "List updated in onboarding"
+    },
+    {
+      "field": "integration_constraints",
+      "old": [],
+      "new": [
+        "Create ServiceTrade work orders for non-emergency requests only",
+        "Do NOT create work orders for emergencies - dispatcher handles manually to avoid duplicates"
+      ],
+      "reason": "List updated in onboarding"
+    },
+    {
+      "field": "emergency_routing_rules.after_timeout_action",
+      "old": null,
+      "new": "Text dispatch at 612-555-0402 and tell caller someone will contact within 20 minutes",
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "emergency_routing_rules.timeout_seconds",
+      "old": null,
+      "new": 50,
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "emergency_routing_rules.secondary_contact",
+      "old": null,
+      "new": "Backup Tech",
+      "reason": "New field added in onboarding"
+    },
+    {
+      "field": "emergency_routing_rules.primary_phone",
+      "old": null,
+      "new": "612-555-0400",
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "emergency_routing_rules.secondary_phone",
+      "old": null,
+      "new": "612-555-0401",
+      "reason": "New field added in onboarding"
+    },
+    {
+      "field": "emergency_routing_rules.primary_contact",
+      "old": "On-call technician (weekly rotation)",
+      "new": "On-call Tech",
+      "reason": "Value confirmed/updated in onboarding"
+    },
+    {
+      "field": "call_transfer_rules.timeout_seconds",
+      "old": null,
+      "new": 35,
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "call_transfer_rules.business_hours_primary",
+      "old": "Front desk then dispatcher",
+      "new": "Main Line",
+      "reason": "Value confirmed/updated in onboarding"
+    },
+    {
+      "field": "call_transfer_rules.business_hours_primary_phone",
+      "old": null,
+      "new": "612-555-0410",
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "call_transfer_rules.business_hours_fallback_phone",
+      "old": null,
+      "new": "612-555-0411",
+      "reason": "Type changed during onboarding update"
+    }
+  ],
+  "fields_still_unknown": [
+    "Timezone not confirmed",
+    "Phone numbers not provided",
+    "On-call rotation assignment process unclear"
+  ]
+}

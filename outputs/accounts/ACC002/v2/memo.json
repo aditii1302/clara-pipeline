@@ -1,0 +1,67 @@
+{
+  "account_id": "ACC002",
+  "company_name": "Voltex Electrical Services",
+  "city_state": "Phoenix, Arizona",
+  "business_hours": {
+    "days": "Monday-Friday",
+    "start": "07:00",
+    "end": "17:30",
+    "timezone": "America/Phoenix",
+    "confirmed": true
+  },
+  "services_supported": [
+    "Commercial electrical contracting",
+    "Industrial electrical",
+    "Panel upgrades",
+    "Emergency electrical repairs"
+  ],
+  "emergency_definition": [
+    "Power outage at commercial facility affecting operations",
+    "Active electrical fire or burning smell from electrical panel",
+    "Exposed live wiring",
+    "Elevator or life safety system failure due to electrical issue"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": "On-call electrician (rotating weekly)",
+    "primary_phone": "602-555-0211",
+    "timeout_seconds": 60,
+    "after_timeout_action": "Tell caller we are paging our technician and they will call back within 30 minutes",
+    "secondary_contact": "Backup on-call electrician",
+    "secondary_phone": "602-555-0212"
+  },
+  "call_transfer_rules": {
+    "business_hours_primary": "Main Office",
+    "business_hours_primary_phone": "602-555-0200",
+    "business_hours_fallback": "Maria (Office Admin)",
+    "business_hours_fallback_phone": "602-555-0201",
+    "timeout_seconds": 40,
+    "transfer_fail_action": "Confirm info captured, promise callback"
+  },
+  "integration_constraints": [],
+  "special_rules": [
+    "If caller identifies as a property manager with multiple properties, flag as priority lead and note for sales team follow-up"
+  ],
+  "software_systems": [
+    "ServiceTrade"
+  ],
+  "questions_or_unknowns": [
+    "Timezone not confirmed",
+    "Business hours unconfirmed (Saturday may apply)",
+    "Emergency on-call rotation phone numbers not provided"
+  ],
+  "notes": "Client wants professional and quick service. Commercial clients do not want to be on hold.",
+  "_source": "onboarding",
+  "non_emergency_routing_rules": {
+    "action": "collect_and_callback",
+    "info_to_collect": [
+      "name",
+      "phone number",
+      "company name",
+      "issue description",
+      "best time to call back"
+    ],
+    "callback_promise": "next business day"
+  },
+  "_version": "v2",
+  "_onboarding_applied_at": "2026-03-06T04:49:46.435400Z"
+}

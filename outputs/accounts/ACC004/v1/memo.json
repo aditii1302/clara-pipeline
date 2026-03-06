@@ -1,0 +1,52 @@
+{
+  "account_id": "ACC004",
+  "company_name": "ArcticAir HVAC",
+  "city_state": "Minneapolis, Minnesota",
+  "business_hours": {
+    "days": "Monday-Friday",
+    "start": "07:00",
+    "end": "17:00",
+    "timezone": null,
+    "confirmed": false
+  },
+  "services_supported": [
+    "Commercial HVAC installation",
+    "Preventive maintenance",
+    "Emergency HVAC repairs",
+    "Refrigeration"
+  ],
+  "emergency_definition": [
+    "No heat in winter",
+    "No cooling for food storage or server room",
+    "Gas leak related to HVAC",
+    "Refrigeration failure affecting food safety",
+    "Complete system failure in hospital or care facility"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": "On-call technician (weekly rotation)",
+    "primary_phone": null,
+    "timeout_seconds": null,
+    "after_timeout_action": null
+  },
+  "call_transfer_rules": {
+    "business_hours_primary": "Front desk then dispatcher",
+    "business_hours_primary_phone": null,
+    "business_hours_fallback": "Dispatcher",
+    "business_hours_fallback_phone": null,
+    "timeout_seconds": null
+  },
+  "integration_constraints": [],
+  "special_rules": [
+    "Agent should be familiar with HVAC terminology (RTU, AHU, etc)"
+  ],
+  "software_systems": [
+    "ServiceTrade"
+  ],
+  "questions_or_unknowns": [
+    "Timezone not confirmed",
+    "Phone numbers not provided",
+    "On-call rotation assignment process unclear"
+  ],
+  "notes": "Clients use technical HVAC terms. Agent must handle terminology naturally.",
+  "_source": "demo"
+}

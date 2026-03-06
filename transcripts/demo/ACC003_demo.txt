@@ -1,0 +1,34 @@
+DEMO CALL TRANSCRIPT - Account ACC003
+Date: 2024-01-17
+
+Rep: Welcome! Tell us about Guardian Alarm Systems.
+
+Client: We're an alarm monitoring and installation company in Chicago, Illinois. Residential and commercial burglar alarms, fire alarm systems, access control.
+
+Rep: What's broken about your current call flow?
+
+Client: We have a monitoring center but customer service calls - billing questions, service requests, new installs - those get routed to our office and it's chaotic. People wait forever.
+
+Rep: What's an emergency to you?
+
+Client: Active alarm triggering, break-in in progress, fire alarm activation. Those go straight to our monitoring center, they handle dispatch.
+
+Rep: And non-emergency?
+
+Client: Equipment not working but no active alarm, billing disputes, wanting to add a camera - all non-urgent.
+
+Rep: Systems you use?
+
+Client: We have our own proprietary monitoring software. We don't use ServiceTrade.
+
+Rep: Business hours?
+
+Client: Monday to Friday 8am to 6pm, Saturday 9 to 2. Central time.
+
+Rep: Transfer preferences?
+
+Client: During hours, to our customer service team. After hours emergencies go to monitoring center directly. Non-emergencies leave a message.
+
+Rep: Any other notes?
+
+Client: We serve a lot of elderly residential customers. The agent needs to be patient and speak slowly if needed.

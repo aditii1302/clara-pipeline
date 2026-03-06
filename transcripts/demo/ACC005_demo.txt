@@ -1,0 +1,34 @@
+DEMO CALL TRANSCRIPT - Account ACC005
+Date: 2024-01-19
+
+Rep: Great to meet you. Tell us about your business.
+
+Client: We're SafeGuard Sprinkler Systems out of Atlanta, Georgia. We install and service fire sprinkler systems for commercial buildings - offices, warehouses, hotels.
+
+Rep: What's your call handling problem?
+
+Client: We have one person answering phones. When she's out, calls just drop. We've lost several big inspection contracts because nobody followed up.
+
+Rep: Define emergency for your business.
+
+Client: Sprinkler head accidentally activated, main valve shut off when it shouldn't be, visible pipe damage or leak. Customer needs someone on-site fast.
+
+Rep: Non-emergencies?
+
+Client: Annual inspection scheduling, 5-year obstruction tests, system upgrades, new proposals.
+
+Rep: Software?
+
+Client: ServiceTrade. But here's the thing - we never want Clara to create sprinkler jobs in ServiceTrade automatically. Our project manager reviews all jobs before they go in.
+
+Rep: That's noted. Business hours?
+
+Client: 8 to 5, Monday through Friday. Eastern time.
+
+Rep: Transfer protocol?
+
+Client: During hours transfer to our office line. After hours for emergencies, call our on-call sprinkler tech. Non-emergency after hours, just collect info and we'll call back.
+
+Rep: Anything else?
+
+Client: We want the agent to sound like part of our team, not a robot. And never mention it's an AI to customers.

@@ -1,0 +1,120 @@
+{
+  "account_id": "ACC003",
+  "company_name": "Guardian Alarm Systems",
+  "v1_created_from": "demo_call",
+  "v2_created_from": "onboarding_call",
+  "generated_at": "2026-03-06T04:49:46.437854Z",
+  "total_changes": 14,
+  "summary": "14 field(s) updated or confirmed during onboarding",
+  "changes": [
+    {
+      "field": "business_hours.timezone",
+      "old": null,
+      "new": "America/Chicago",
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "business_hours.confirmed",
+      "old": false,
+      "new": true,
+      "reason": "Value confirmed/updated in onboarding"
+    },
+    {
+      "field": "business_hours.saturday_end",
+      "old": null,
+      "new": "14:00",
+      "reason": "New field added in onboarding"
+    },
+    {
+      "field": "non_emergency_routing_rules",
+      "old": null,
+      "new": {
+        "action": "collect_and_callback",
+        "info_to_collect": [
+          "name",
+          "phone number",
+          "account number if available",
+          "issue description"
+        ],
+        "callback_promise": "next business day - do not promise same-day callback on weekends"
+      },
+      "reason": "New field added in onboarding"
+    },
+    {
+      "field": "special_rules",
+      "old": [
+        "Many elderly residential customers - be patient and speak slowly"
+      ],
+      "new": [
+        "Many elderly customers - speak slowly, repeat information, be extra patient if caller seems confused or distressed",
+        "Clara must state in greeting that calls may be recorded for quality purposes - this is a legal requirement"
+      ],
+      "reason": "List updated in onboarding"
+    },
+    {
+      "field": "integration_constraints",
+      "old": [
+        "No ServiceTrade - proprietary monitoring software",
+        "No job creation by Clara"
+      ],
+      "new": [
+        "Do not use ServiceTrade or create any jobs - collect info and route only"
+      ],
+      "reason": "List updated in onboarding"
+    },
+    {
+      "field": "emergency_routing_rules.primary_contact",
+      "old": "Monitoring center",
+      "new": "24/7 Monitoring Center",
+      "reason": "Value confirmed/updated in onboarding"
+    },
+    {
+      "field": "emergency_routing_rules.after_timeout_action",
+      "old": null,
+      "new": "Retry once - if still no answer tell caller monitoring center will contact within 5 minutes",
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "emergency_routing_rules.primary_phone",
+      "old": null,
+      "new": "312-555-0300",
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "emergency_routing_rules.timeout_seconds",
+      "old": null,
+      "new": 20,
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "call_transfer_rules.transfer_fail_action",
+      "old": null,
+      "new": "Instruct caller to leave voicemail at same number",
+      "reason": "New field added in onboarding"
+    },
+    {
+      "field": "call_transfer_rules.timeout_seconds",
+      "old": null,
+      "new": 45,
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "call_transfer_rules.business_hours_primary",
+      "old": "Customer service team",
+      "new": "Customer Service Team",
+      "reason": "Value confirmed/updated in onboarding"
+    },
+    {
+      "field": "call_transfer_rules.business_hours_primary_phone",
+      "old": null,
+      "new": "312-555-0301",
+      "reason": "Type changed during onboarding update"
+    }
+  ],
+  "fields_still_unknown": [
+    "Saturday hours not confirmed",
+    "Timezone not confirmed",
+    "Phone numbers for transfer not provided",
+    "After-hours non-emergency handling undefined"
+  ]
+}

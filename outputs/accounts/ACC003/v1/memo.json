@@ -1,0 +1,54 @@
+{
+  "account_id": "ACC003",
+  "company_name": "Guardian Alarm Systems",
+  "city_state": "Chicago, Illinois",
+  "business_hours": {
+    "days": "Monday-Saturday",
+    "start": "08:00",
+    "end": "18:00",
+    "timezone": null,
+    "confirmed": false
+  },
+  "services_supported": [
+    "Burglar alarm monitoring",
+    "Fire alarm systems",
+    "Access control",
+    "Residential and commercial security"
+  ],
+  "emergency_definition": [
+    "Active alarm triggering",
+    "Break-in in progress",
+    "Fire alarm activation"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": "Monitoring center",
+    "primary_phone": null,
+    "timeout_seconds": null,
+    "after_timeout_action": null
+  },
+  "call_transfer_rules": {
+    "business_hours_primary": "Customer service team",
+    "business_hours_primary_phone": null,
+    "business_hours_fallback": null,
+    "business_hours_fallback_phone": null,
+    "timeout_seconds": null
+  },
+  "integration_constraints": [
+    "No ServiceTrade - proprietary monitoring software",
+    "No job creation by Clara"
+  ],
+  "special_rules": [
+    "Many elderly residential customers - be patient and speak slowly"
+  ],
+  "software_systems": [
+    "Proprietary monitoring software"
+  ],
+  "questions_or_unknowns": [
+    "Saturday hours not confirmed",
+    "Timezone not confirmed",
+    "Phone numbers for transfer not provided",
+    "After-hours non-emergency handling undefined"
+  ],
+  "notes": "Serves many elderly customers. Patience and clarity important.",
+  "_source": "demo"
+}

@@ -1,0 +1,145 @@
+{
+  "account_id": "ACC005",
+  "company_name": "SafeGuard Sprinkler Systems",
+  "v1_created_from": "demo_call",
+  "v2_created_from": "onboarding_call",
+  "generated_at": "2026-03-06T04:49:46.442416Z",
+  "total_changes": 17,
+  "summary": "17 field(s) updated or confirmed during onboarding",
+  "changes": [
+    {
+      "field": "business_hours.timezone",
+      "old": null,
+      "new": "America/New_York",
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "business_hours.confirmed",
+      "old": false,
+      "new": true,
+      "reason": "Value confirmed/updated in onboarding"
+    },
+    {
+      "field": "non_emergency_routing_rules",
+      "old": null,
+      "new": {
+        "action": "collect_and_callback",
+        "info_to_collect": [
+          "name",
+          "phone number",
+          "building address",
+          "description of issue"
+        ],
+        "callback_promise": "next business day"
+      },
+      "reason": "New field added in onboarding"
+    },
+    {
+      "field": "special_rules",
+      "old": [
+        "Never reveal agent is an AI - say I am Clara the SafeGuard assistant"
+      ],
+      "new": [
+        "Never reveal to caller that Clara is an AI - if asked say I am Clara the SafeGuard assistant and continue",
+        "For inspection requests collect building square footage and number of floors - needed for accurate quote"
+      ],
+      "reason": "List updated in onboarding"
+    },
+    {
+      "field": "emergency_definition",
+      "old": [
+        "Sprinkler head accidentally activated",
+        "Main valve shut off unexpectedly",
+        "Visible pipe damage or leak"
+      ],
+      "new": [
+        "Active sprinkler head discharging",
+        "Main supply valve found closed or tampered with",
+        "Visible pipe damage with water leaking",
+        "Sprinkler system showing trouble signal on panel"
+      ],
+      "reason": "List updated in onboarding"
+    },
+    {
+      "field": "integration_constraints",
+      "old": [
+        "Clara must never create jobs in ServiceTrade - all jobs created manually by project manager"
+      ],
+      "new": [
+        "Clara must NEVER create any job in ServiceTrade under any circumstance - not emergency not non-emergency - all jobs created manually by project manager"
+      ],
+      "reason": "List updated in onboarding"
+    },
+    {
+      "field": "emergency_routing_rules.after_timeout_action",
+      "old": null,
+      "new": "Tell caller we are dispatching someone and they will receive a call within 20 minutes",
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "emergency_routing_rules.timeout_seconds",
+      "old": null,
+      "new": 45,
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "emergency_routing_rules.secondary_contact",
+      "old": null,
+      "new": "Dave (Operations Manager)",
+      "reason": "New field added in onboarding"
+    },
+    {
+      "field": "emergency_routing_rules.primary_phone",
+      "old": null,
+      "new": "404-555-0500",
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "emergency_routing_rules.secondary_phone",
+      "old": null,
+      "new": "404-555-0501",
+      "reason": "New field added in onboarding"
+    },
+    {
+      "field": "emergency_routing_rules.primary_contact",
+      "old": "On-call sprinkler tech",
+      "new": "On-call Tech",
+      "reason": "Value confirmed/updated in onboarding"
+    },
+    {
+      "field": "call_transfer_rules.timeout_seconds",
+      "old": null,
+      "new": 30,
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "call_transfer_rules.business_hours_primary",
+      "old": "Office line",
+      "new": "Main Office",
+      "reason": "Value confirmed/updated in onboarding"
+    },
+    {
+      "field": "call_transfer_rules.business_hours_primary_phone",
+      "old": null,
+      "new": "404-555-0510",
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "call_transfer_rules.business_hours_fallback",
+      "old": null,
+      "new": "Lisa (Project Coordinator)",
+      "reason": "Type changed during onboarding update"
+    },
+    {
+      "field": "call_transfer_rules.business_hours_fallback_phone",
+      "old": null,
+      "new": "404-555-0511",
+      "reason": "Type changed during onboarding update"
+    }
+  ],
+  "fields_still_unknown": [
+    "Timezone not confirmed",
+    "Phone numbers not provided",
+    "After-hours routing details not specified"
+  ]
+}

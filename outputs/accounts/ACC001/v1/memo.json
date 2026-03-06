@@ -1,0 +1,63 @@
+{
+  "account_id": "ACC001",
+  "company_name": "Pinnacle Fire Protection",
+  "business_hours": {
+    "days": "Monday-Friday",
+    "start": "8:00",
+    "end": "5:00/5:30",
+    "timezone": null,
+    "confirmed": false
+  },
+  "office_address": null,
+  "city_state": "Dallas, Texas",
+  "services_supported": [
+    "fire sprinkler installation",
+    "fire sprinkler maintenance",
+    "fire alarm systems",
+    "fire extinguisher servicing"
+  ],
+  "emergency_definition": [
+    "Active sprinkler discharge",
+    "fire alarm going off",
+    "active fire",
+    "water damage"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": "on-call rotation",
+    "primary_phone": null,
+    "fallback_contact": null,
+    "fallback_phone": null,
+    "timeout_seconds": null,
+    "after_timeout_action": null
+  },
+  "non_emergency_routing_rules": {
+    "action": "collect_and_callback",
+    "contact": null,
+    "phone": null
+  },
+  "call_transfer_rules": {
+    "business_hours_primary": "main office number",
+    "business_hours_primary_phone": null,
+    "business_hours_fallback": "dispatcher Sarah",
+    "business_hours_fallback_phone": null,
+    "timeout_seconds": null,
+    "transfer_fail_action": null
+  },
+  "integration_constraints": [],
+  "special_rules": [
+    "make sure it doesn't sound robotic"
+  ],
+  "after_hours_flow_summary": "calls go to on-call rotation",
+  "office_hours_flow_summary": "calls go to main office number, then dispatcher Sarah if no answer",
+  "software_systems": [
+    "ServiceTrade"
+  ],
+  "questions_or_unknowns": [
+    "confirm business hours end time",
+    "confirm timezone",
+    "confirm primary and fallback phone numbers"
+  ],
+  "notes": "customer is concerned about calls sounding robotic, especially in emergencies",
+  "_source": "demo",
+  "_extraction_model": "llama3-70b-8192"
+}

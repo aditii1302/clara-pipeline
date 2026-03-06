@@ -1,0 +1,34 @@
+DEMO CALL TRANSCRIPT - Account ACC002
+Date: 2024-01-16
+
+Rep: Thanks for your time today. Tell me about your company.
+
+Client: We're Voltex Electrical Services, commercial and industrial electrical contractors out of Phoenix, Arizona. We do everything from panel upgrades to emergency electrical repairs.
+
+Rep: What's your current call handling situation?
+
+Client: It's terrible honestly. We have one office admin who handles calls during the day and after hours it just goes to voicemail. We lose jobs because competitors answer faster.
+
+Rep: What would you consider an emergency call?
+
+Client: Power outage at a commercial facility, electrical fire hazard, exposed wiring - anything that poses immediate safety risk or is causing a business to be down.
+
+Rep: How about non-emergencies?
+
+Client: New project quotes, permit questions, scheduled maintenance - all of that can wait till next day.
+
+Rep: Any software systems we should know about?
+
+Client: We use ServiceTrade too actually. And we have a separate CRM but it's not that important.
+
+Rep: Roughly what are your hours?
+
+Client: We're 7am to 6pm Monday through Friday. Sometimes Saturday mornings 8 to 12 for urgent stuff but that's not official.
+
+Rep: After hours routing?
+
+Client: We have an emergency line that rotates among three senior electricians. I can get you those numbers later.
+
+Rep: Perfect. Anything specific about how calls should be handled?
+
+Client: Be professional but quick. Commercial clients don't want to be on hold. Get to the point.

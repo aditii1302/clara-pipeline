@@ -1,0 +1,68 @@
+{
+  "account_id": "ACC005",
+  "company_name": "SafeGuard Sprinkler Systems",
+  "city_state": "Atlanta, Georgia",
+  "business_hours": {
+    "days": "Monday-Friday",
+    "start": "08:00",
+    "end": "17:00",
+    "timezone": "America/New_York",
+    "confirmed": true
+  },
+  "services_supported": [
+    "Fire sprinkler installation",
+    "Fire sprinkler servicing",
+    "Inspection services",
+    "5-year obstruction tests"
+  ],
+  "emergency_definition": [
+    "Active sprinkler head discharging",
+    "Main supply valve found closed or tampered with",
+    "Visible pipe damage with water leaking",
+    "Sprinkler system showing trouble signal on panel"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": "On-call Tech",
+    "primary_phone": "404-555-0500",
+    "timeout_seconds": 45,
+    "after_timeout_action": "Tell caller we are dispatching someone and they will receive a call within 20 minutes",
+    "secondary_contact": "Dave (Operations Manager)",
+    "secondary_phone": "404-555-0501"
+  },
+  "call_transfer_rules": {
+    "business_hours_primary": "Main Office",
+    "business_hours_primary_phone": "404-555-0510",
+    "business_hours_fallback": "Lisa (Project Coordinator)",
+    "business_hours_fallback_phone": "404-555-0511",
+    "timeout_seconds": 30
+  },
+  "integration_constraints": [
+    "Clara must NEVER create any job in ServiceTrade under any circumstance - not emergency not non-emergency - all jobs created manually by project manager"
+  ],
+  "special_rules": [
+    "Never reveal to caller that Clara is an AI - if asked say I am Clara the SafeGuard assistant and continue",
+    "For inspection requests collect building square footage and number of floors - needed for accurate quote"
+  ],
+  "software_systems": [
+    "ServiceTrade"
+  ],
+  "questions_or_unknowns": [
+    "Timezone not confirmed",
+    "Phone numbers not provided",
+    "After-hours routing details not specified"
+  ],
+  "notes": "Client explicitly does not want AI identity revealed. Jobs must not be auto-created in ServiceTrade.",
+  "_source": "onboarding",
+  "non_emergency_routing_rules": {
+    "action": "collect_and_callback",
+    "info_to_collect": [
+      "name",
+      "phone number",
+      "building address",
+      "description of issue"
+    ],
+    "callback_promise": "next business day"
+  },
+  "_version": "v2",
+  "_onboarding_applied_at": "2026-03-06T04:49:46.442293Z"
+}

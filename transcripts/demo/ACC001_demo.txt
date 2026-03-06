@@ -1,0 +1,38 @@
+DEMO CALL TRANSCRIPT - Account ACC001
+Date: 2024-01-15
+
+Rep: Hi, thanks for joining us today! Can you tell me a bit about your business?
+
+Client: Sure, we're Pinnacle Fire Protection. We handle fire sprinkler installation and maintenance, fire alarm systems, and fire extinguisher servicing. We're based in Dallas, Texas.
+
+Rep: Great! What are your biggest pain points with call handling right now?
+
+Client: Honestly, we miss a ton of after-hours calls. When a sprinkler goes off at 2am, the customer is panicking and nobody answers. Our on-call tech has to handle everything manually and it's a mess.
+
+Rep: How many calls do you get after hours roughly?
+
+Client: Maybe 10-15 emergency calls a week after hours. Plus during the day we get maybe 40-50 calls and our receptionist gets overwhelmed.
+
+Rep: What counts as an emergency for you?
+
+Client: Active sprinkler discharge, fire alarm going off, anything with active fire or water damage. Those need someone immediately.
+
+Rep: And non-emergencies?
+
+Client: Inspection scheduling, quote requests, service calls that can wait - those can be next business day.
+
+Rep: Do you use any field service software?
+
+Client: Yeah we use ServiceTrade for job management.
+
+Rep: What are your normal business hours?
+
+Client: We're open Monday through Friday, I think 8 to 5. Maybe 8 to 5:30. I'd have to double check with the office manager.
+
+Rep: Who should calls be transferred to during business hours?
+
+Client: Main office number, then if no answer, to our dispatcher Sarah. After hours it goes to our on-call rotation.
+
+Rep: This sounds like a great fit for Clara. Any other concerns?
+
+Client: Just make sure it doesn't sound robotic. Our customers are stressed when they call, especially in emergencies.

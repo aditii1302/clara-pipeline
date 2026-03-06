@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-03-06T05:57:16.417530Z",
+  "total_accounts": 5,
+  "pipeline_a_results": {
+    "ACC001": "success",
+    "ACC002": "success",
+    "ACC003": "success",
+    "ACC004": "success",
+    "ACC005": "success"
+  },
+  "pipeline_b_results": {
+    "ACC001": "success",
+    "ACC002": "success",
+    "ACC003": "success",
+    "ACC004": "success",
+    "ACC005": "success"
+  },
+  "overall_status": "complete"
+}

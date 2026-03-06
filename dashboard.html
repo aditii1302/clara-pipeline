@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clara Pipeline Dashboard</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0f172a; color: #e2e8f0; }
+  
+  .header { background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); padding: 2rem; border-bottom: 1px solid #334155; }
+  .header h1 { font-size: 1.8rem; font-weight: 700; color: #f8fafc; }
+  .header h1 span { color: #38bdf8; }
+  .header p { color: #94a3b8; margin-top: 0.25rem; font-size: 0.9rem; }
+  
+  .container { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+  
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 2rem; }
+  .stat-card { background: #1e293b; border: 1px solid #334155; border-radius: 8px; padding: 1.25rem; }
+  .stat-card .label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: #64748b; }
+  .stat-card .value { font-size: 2rem; font-weight: 700; color: #38bdf8; margin-top: 0.25rem; }
+  
+  .accounts-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 1.5rem; }
+  
+  .account-card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; overflow: hidden; }
+  .account-card-header { padding: 1.25rem; border-bottom: 1px solid #334155; display: flex; justify-content: space-between; align-items: flex-start; }
+  .account-card-header h3 { font-size: 1rem; font-weight: 600; color: #f1f5f9; }
+  .account-card-header .acc-id { font-size: 0.75rem; color: #64748b; font-family: monospace; margin-top: 0.2rem; }
+  .versions { display: flex; gap: 0.5rem; }
+  .badge { font-size: 0.7rem; padding: 0.2rem 0.5rem; border-radius: 4px; font-weight: 600; font-family: monospace; }
+  .badge-v1 { background: #1d4ed8; color: #bfdbfe; }
+  .badge-v2 { background: #065f46; color: #a7f3d0; }
+  .badge-pending { background: #78350f; color: #fde68a; }
+  
+  .account-card-body { padding: 1.25rem; }
+  .info-row { display: flex; justify-content: space-between; margin-bottom: 0.6rem; font-size: 0.82rem; }
+  .info-row .key { color: #64748b; }
+  .info-row .val { color: #cbd5e1; text-align: right; max-width: 60%; }
+  .info-row .val.confirmed { color: #34d399; }
+  .info-row .val.unconfirmed { color: #fbbf24; }
+  
+  .emergency-list { margin-top: 0.75rem; }
+  .emergency-list .title { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; color: #64748b; margin-bottom: 0.4rem; }
+  .emergency-tag { display: inline-block; background: #7f1d1d; color: #fca5a5; font-size: 0.72rem; padding: 0.2rem 0.5rem; border-radius: 4px; margin: 0.15rem 0.15rem 0; }
+  
+  .unknowns { margin-top: 0.75rem; background: #1c1917; border: 1px solid #57534e; border-radius: 6px; padding: 0.75rem; }
+  .unknowns .title { font-size: 0.72rem; color: #fbbf24; margin-bottom: 0.3rem; }
+  .unknowns ul { list-style: none; }
+  .unknowns li { font-size: 0.75rem; color: #a8a29e; padding: 0.15rem 0; }
+  .unknowns li::before { content: "⚠ "; color: #fbbf24; }
+  
+  .changes-section { margin-top: 0.75rem; background: #0f2417; border: 1px solid #14532d; border-radius: 6px; padding: 0.75rem; }
+  .changes-section .title { font-size: 0.72rem; color: #34d399; margin-bottom: 0.3rem; }
+  .change-item { font-size: 0.75rem; color: #86efac; padding: 0.15rem 0; border-bottom: 1px solid #166534; }
+  .change-item:last-child { border: none; }
+  .change-field { font-family: monospace; color: #4ade80; }
+  
+  .no-data { text-align: center; padding: 4rem; color: #475569; }
+  .no-data h2 { font-size: 1.5rem; margin-bottom: 1rem; }
+  .no-data p { font-size: 0.9rem; line-height: 1.6; }
+  .no-data code { background: #1e293b; padding: 0.2rem 0.5rem; border-radius: 4px; font-family: monospace; color: #38bdf8; }
+
+  .load-btn { background: #0ea5e9; color: white; border: none; padding: 0.75rem 1.5rem; border-radius: 8px; cursor: pointer; font-size: 0.9rem; font-weight: 600; margin-top: 1rem; }
+  .load-btn:hover { background: #0284c7; }
+  
+  input[type="file"] { display: none; }
+  
+  .prompt-preview { margin-top: 0.75rem; }
+  .prompt-preview summary { font-size: 0.8rem; color: #38bdf8; cursor: pointer; }
+  .prompt-preview pre { margin-top: 0.5rem; background: #0f172a; border: 1px solid #334155; border-radius: 6px; padding: 0.75rem; font-size: 0.7rem; color: #94a3b8; overflow-x: auto; max-height: 200px; overflow-y: auto; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>Clara <span>Pipeline Dashboard</span></h1>
+  <p>Demo Call → v1 Agent Spec → Onboarding → v2 Agent Spec</p>
+</div>
+
+<div class="container">
+  <div id="upload-section" style="text-align:center; padding: 3rem; background: #1e293b; border-radius: 12px; border: 2px dashed #334155; margin-bottom: 2rem;">
+    <h2 style="color: #94a3b8; margin-bottom: 1rem;">Load Pipeline Output Files</h2>
+    <p style="color: #64748b; font-size: 0.9rem;">Select all JSON files from your <code style="color:#38bdf8">outputs/accounts/</code> and <code style="color:#38bdf8">changelog/</code> directories</p>
+    <label for="fileInput" class="load-btn" style="display:inline-block; margin-top: 1rem;">📁 Load Output Files</label>
+    <input type="file" id="fileInput" multiple accept=".json">
+    <p style="color: #475569; font-size: 0.75rem; margin-top: 1rem;">Or load the sample data below</p>
+    <button class="load-btn" onclick="loadSampleData()" style="background: #059669; margin-left: 0.5rem;">Load Sample Data</button>
+  </div>
+
+  <div id="stats" class="stats" style="display:none"></div>
+  <div id="accounts" class="accounts-grid"></div>
+</div>
+
+<script>
+let allData = {};
+
+document.getElementById('fileInput').addEventListener('change', async (e) => {
+  const files = Array.from(e.target.files);
+  allData = {};
+  
+  for (const file of files) {
+    try {
+      const text = await file.text();
+      const json = JSON.parse(text);
+      const name = file.name;
+      
+      // Parse filename to determine account + type
+      const accMatch = name.match(/^(ACC\d+)/);
+      if (!accMatch) continue;
+      const accId = accMatch[1];
+      
+      if (!allData[accId]) allData[accId] = {};
+      
+      if (name.includes('/v1/') || name.includes('\\v1\\') || name.includes('_v1')) {
+        if (name.includes('memo')) allData[accId].v1_memo = json;
+        if (name.includes('agent_spec')) allData[accId].v1_spec = json;
+      } else if (name.includes('/v2/') || name.includes('\\v2\\') || name.includes('_v2')) {
+        if (name.includes('memo')) allData[accId].v2_memo = json;
+        if (name.includes('agent_spec')) allData[accId].v2_spec = json;
+      } else if (name.includes('changes')) {
+        allData[accId].changelog = json;
+      }
+      
+      // Also try matching by content
+      if (json.account_id) {
+        const aid = json.account_id;
+        if (!allData[aid]) allData[aid] = {};
+        if (json.version === 'v1' && json.system_prompt) allData[aid].v1_spec = json;
+        else if (json.version === 'v2' && json.system_prompt) allData[aid].v2_spec = json;
+        else if (json._source === 'demo') allData[aid].v1_memo = json;
+        else if (json._source === 'onboarding' || json._version === 'v2') allData[aid].v2_memo = json;
+        else if (json.changes) allData[aid].changelog = json;
+      }
+    } catch(err) {
+      console.warn('Could not parse', file.name, err);
+    }
+  }
+  
+  renderDashboard();
+});
+
+function loadSampleData() {
+  // Load demo data for preview
+  allData = {
+    "ACC001": {
+      v1_memo: {
+        account_id: "ACC001", company_name: "Pinnacle Fire Protection", city_state: "Dallas, Texas",
+        business_hours: { days: "Monday-Friday", start: "08:00", end: "17:00", timezone: null, confirmed: false },
+        emergency_definition: ["Active sprinkler discharge", "Fire alarm activation"],
+        emergency_routing_rules: { primary_phone: "TBD", timeout_seconds: null },
+        call_transfer_rules: { business_hours_primary_phone: "TBD" },
+        software_systems: ["ServiceTrade"],
+        questions_or_unknowns: ["Timezone not confirmed", "Exact business hours unclear (8-5 or 8-5:30)", "Emergency routing phone numbers", "After-hours on-call rotation details"],
+        _source: "demo"
+      },
+      v2_memo: {
+        account_id: "ACC001", company_name: "Pinnacle Fire Protection", city_state: "Dallas, Texas",
+        business_hours: { days: "Monday-Friday", start: "08:00", end: "17:00", timezone: "America/Chicago", confirmed: true },
+        emergency_definition: ["Active sprinkler discharge", "Fire alarm activation", "Smoke detector going off", "Visible fire or water damage from sprinkler"],
+        emergency_routing_rules: { primary_contact: "Emergency Dispatch", primary_phone: "214-555-0101", secondary_contact: "Mike (Senior Tech)", secondary_phone: "214-555-0198", timeout_seconds: 45, after_timeout_action: "Text dispatch and inform caller of 15-min callback" },
+        call_transfer_rules: { business_hours_primary: "Main Office", business_hours_primary_phone: "214-555-0100", business_hours_fallback: "Sarah (Dispatcher)", business_hours_fallback_phone: "214-555-0145", timeout_seconds: 30 },
+        integration_constraints: ["Never create sprinkler emergency jobs in ServiceTrade - go directly to dispatch"],
+        special_rules: ["If caller mentions 'lawsuit' or 'attorney', immediately transfer to Janet at 214-555-0199, do not collect any information"],
+        software_systems: ["ServiceTrade"],
+        questions_or_unknowns: [],
+        _source: "onboarding", _version: "v2"
+      },
+      changelog: {
+        account_id: "ACC001", company_name: "Pinnacle Fire Protection",
+        total_changes: 8, generated_at: new Date().toISOString(),
+        summary: "8 fields updated or confirmed during onboarding",
+        changes: [
+          { field: "business_hours.timezone", old: null, new: "America/Chicago", reason: "Confirmed in onboarding" },
+          { field: "business_hours.confirmed", old: false, new: true, reason: "Confirmed in onboarding" },
+          { field: "emergency_definition", old: ["Active sprinkler discharge"], new: ["Active sprinkler discharge", "Fire alarm activation", "Smoke detector going off", "Visible fire or water damage"], reason: "Expanded in onboarding" },
+          { field: "emergency_routing_rules.primary_phone", old: null, new: "214-555-0101", reason: "Provided in onboarding" },
+          { field: "special_rules", old: [], new: ["If caller mentions lawsuit or attorney..."], reason: "New field added in onboarding" }
+        ],
+        fields_still_unknown: []
+      }
+    }
+  };
+  renderDashboard();
+}
+
+function renderDashboard() {
+  document.getElementById('upload-section').style.display = 'none';
+  
+  const accounts = Object.entries(allData);
+  const total = accounts.length;
+  const withV2 = accounts.filter(([,d]) => d.v2_memo || d.v2_spec).length;
+  const totalChanges = accounts.reduce((s, [,d]) => s + (d.changelog?.total_changes || 0), 0);
+  const openUnknowns = accounts.reduce((s, [,d]) => s + ((d.v1_memo?.questions_or_unknowns || []).length), 0);
+  
+  const statsEl = document.getElementById('stats');
+  statsEl.style.display = 'grid';
+  statsEl.innerHTML = `
+    <div class="stat-card"><div class="label">Accounts</div><div class="value">${total}</div></div>
+    <div class="stat-card"><div class="label">v2 Ready</div><div class="value">${withV2}</div></div>
+    <div class="stat-card"><div class="label">Total Changes</div><div class="value">${totalChanges}</div></div>
+    <div class="stat-card"><div class="label">Open Unknowns</div><div class="value">${openUnknowns}</div></div>
+  `;
+  
+  const accountsEl = document.getElementById('accounts');
+  accountsEl.innerHTML = accounts.map(([accId, data]) => renderAccountCard(accId, data)).join('');
+}
+
+function renderAccountCard(accId, data) {
+  const memo = data.v2_memo || data.v1_memo || {};
+  const spec = data.v2_spec || data.v1_spec || {};
+  const changelog = data.changelog || {};
+  const hasV2 = !!(data.v2_memo || data.v2_spec);
+  
+  const bh = memo.business_hours || {};
+  const bhConfirmed = bh.confirmed;
+  const unknowns = memo.questions_or_unknowns || [];
+  const emergencies = memo.emergency_definition || [];
+  const changes = changelog.changes || [];
+  
+  const versionBadges = `
+    <span class="badge badge-v1">v1</span>
+    ${hasV2 ? '<span class="badge badge-v2">v2</span>' : '<span class="badge badge-pending">v2 pending</span>'}
+  `;
+  
+  const emergencyTags = emergencies.slice(0, 3).map(e => `<span class="emergency-tag">${e}</span>`).join('') 
+    + (emergencies.length > 3 ? `<span class="emergency-tag">+${emergencies.length - 3} more</span>` : '');
+  
+  const unknownsHtml = unknowns.length > 0 ? `
+    <div class="unknowns">
+      <div class="title">⚠ Open Questions (${unknowns.length})</div>
+      <ul>${unknowns.map(u => `<li>${u}</li>`).join('')}</ul>
+    </div>` : '';
+  
+  const changesHtml = changes.length > 0 ? `
+    <div class="changes-section">
+      <div class="title">✓ ${changes.length} changes in v2</div>
+      ${changes.slice(0, 3).map(c => `<div class="change-item"><span class="change-field">${c.field}</span>: ${c.reason}</div>`).join('')}
+      ${changes.length > 3 ? `<div class="change-item" style="color:#64748b">...and ${changes.length - 3} more</div>` : ''}
+    </div>` : '';
+  
+  const promptPreview = spec.system_prompt ? `
+    <details class="prompt-preview">
+      <summary>View System Prompt Preview</summary>
+      <pre>${spec.system_prompt?.slice(0, 800)}...</pre>
+    </details>` : '';
+  
+  return `
+  <div class="account-card">
+    <div class="account-card-header">
+      <div>
+        <h3>${memo.company_name || 'Unknown Company'}</h3>
+        <div class="acc-id">${accId} · ${memo.city_state || 'Location unknown'}</div>
+      </div>
+      <div class="versions">${versionBadges}</div>
+    </div>
+    <div class="account-card-body">
+      <div class="info-row">
+        <span class="key">Business Hours</span>
+        <span class="val ${bhConfirmed ? 'confirmed' : 'unconfirmed'}">
+          ${bh.days || 'Unknown'} ${bh.start || '?'}–${bh.end || '?'} ${bh.timezone || ''}
+          ${bhConfirmed ? '✓' : '⚠ unconfirmed'}
+        </span>
+      </div>
+      <div class="info-row">
+        <span class="key">Services</span>
+        <span class="val">${(memo.services_supported || []).slice(0, 2).join(', ') || 'See notes'}</span>
+      </div>
+      <div class="info-row">
+        <span class="key">Software</span>
+        <span class="val">${(memo.software_systems || []).join(', ') || 'None listed'}</span>
+      </div>
+      <div class="info-row">
+        <span class="key">Emergency Phone</span>
+        <span class="val">${memo.emergency_routing_rules?.primary_phone || '⚠ Not set'}</span>
+      </div>
+      ${emergencies.length > 0 ? `
+      <div class="emergency-list">
+        <div class="title">Emergency Triggers</div>
+        ${emergencyTags}
+      </div>` : ''}
+      ${unknownsHtml}
+      ${changesHtml}
+      ${promptPreview}
+    </div>
+  </div>`;
+}
+</script>
+</body>
+</html>
